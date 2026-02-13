@@ -1,0 +1,35 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "minecraft-rcon-mcp"
+version = "1.0.0"
+description = "MCP server for Minecraft — RCON commands, log monitoring, database queries, and plugin health checks"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11"
+keywords = ["minecraft", "mcp", "rcon", "ai", "llm", "model-context-protocol"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Games/Entertainment",
+    "Topic :: Software Development :: Testing",
+]
+dependencies = [
+    "mcp[cli]>=1.0.0",
+    "aio_mc_rcon>=0.3.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/YOUR_USERNAME/minecraft-rcon-mcp"
+Repository = "https://github.com/YOUR_USERNAME/minecraft-rcon-mcp"
+Issues = "https://github.com/YOUR_USERNAME/minecraft-rcon-mcp/issues"
+
+[project.scripts]
+minecraft-rcon-mcp = "minecraft_rcon_mcp:main"
