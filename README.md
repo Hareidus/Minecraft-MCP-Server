@@ -141,6 +141,12 @@ Add to your `.mcp.json`:
   }
 }
 ```
+## Find your server.properties
+rcon.password=
+rcon.port=
+enable-rcon=true
+
+
 
 ---
 
@@ -220,3 +226,4 @@ AI Agent 编写插件代码
 ## License
 
 [MIT](LICENSE)
+
